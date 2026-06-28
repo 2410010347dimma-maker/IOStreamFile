@@ -1,0 +1,5 @@
+Laptop Asus;8500000.0;5
+Mouse Wireless;150000.0;15
+Keyboard Mekanik;450000.0;8
+Headset Gaming;600000.0;10
+Monitor LED;1800000.0;4
